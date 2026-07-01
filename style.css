@@ -11,7 +11,7 @@ body {
 
 header {
 
-    background: linear-gradient(135deg, #667eea, #764ba2);
+    background: red;
     color: white;
     padding: 25px;
     text-align: center;
